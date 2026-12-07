@@ -135,8 +135,8 @@ select.inp{font-family:'Noto Sans SC',sans-serif;font-size:14px;cursor:pointer}
 .slot-dot.win{background:var(--cyan);box-shadow:0 0 8px rgba(56,225,198,.6)}
 .slot-dot.loss{background:var(--purple);box-shadow:0 0 8px rgba(177,140,255,.6)}
 .slot-lights{display:flex;gap:5px;justify-content:center}
-.slot-light{width:7px;height:7px;border-radius:50%;background:var(--panel3);animation:led 1.8s linear infinite;animation-delay:calc(var(--i,0)*-.11s)}
-@keyframes led{0%,100%{opacity:.35}50%{background:var(--c);opacity:1}}
+.slot-light{width:8px;height:8px;border-radius:50%;background:var(--c);opacity:.55;box-shadow:0 0 4px var(--c);animation:led 1.8s linear infinite;animation-delay:calc(var(--i,0)*-.11s)}
+@keyframes led{0%,100%{opacity:.45;box-shadow:0 0 3px var(--c)}50%{opacity:1;box-shadow:0 0 10px var(--c),0 0 4px var(--c)}}
 @media (prefers-reduced-motion: reduce){.slot-light,.ph .dot{animation:none}}
 /* ---------- stats ---------- */
 .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
